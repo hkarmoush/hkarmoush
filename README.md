@@ -30,11 +30,13 @@ Outside of work: I freelance, I'm a father (to one of each), and I paint/draw wh
 
 <!-- OSS-BADGES:START -->
 <p align="center">
-  <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Agenkit-ai%2Fgenkit&type=pullrequests"><img src="https://img.shields.io/badge/Genkit-3%20merged-58A6FF?style=for-the-badge&logo=firebase&logoColor=white&labelColor=333333" alt="Genkit: 3 merged" /></a>
   <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Amozilla-mobile%2Ffirefox-ios&type=pullrequests"><img src="https://img.shields.io/badge/Firefox%20iOS-19%20merged-58A6FF?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=333333" alt="Firefox iOS: 19 merged" /></a>
   <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Adart-lang%2Ftools&type=pullrequests"><img src="https://img.shields.io/badge/dart--lang%2Ftools-8%20merged-58A6FF?style=for-the-badge&logo=dart&logoColor=white&labelColor=333333" alt="dart-lang/tools: 8 merged" /></a>
-  <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Aflutter%2Fdevtools&type=pullrequests"><img src="https://img.shields.io/badge/Flutter%20DevTools-1%20merged-58A6FF?style=for-the-badge&logo=flutter&logoColor=white&labelColor=333333" alt="Flutter DevTools: 1 merged" /></a>
+  <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Agenkit-ai%2Fgenkit%20repo%3Agenkit-ai%2Fgenkit-python&type=pullrequests"><img src="https://img.shields.io/badge/Genkit-4%20merged-58A6FF?style=for-the-badge&logo=firebase&logoColor=white&labelColor=333333" alt="Genkit: 4 merged" /></a>
+  <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Adebpalash%2FVoiceStudio&type=pullrequests"><img src="https://img.shields.io/badge/VoiceStudio-4%20merged-58A6FF?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=333333" alt="VoiceStudio: 4 merged" /></a>
+  <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Aflutter%2Fflutter%20repo%3Aflutter%2Fpackages%20repo%3Aflutter%2Fdevtools&type=pullrequests"><img src="https://img.shields.io/badge/Flutter-2%20merged-58A6FF?style=for-the-badge&logo=flutter&logoColor=white&labelColor=333333" alt="Flutter: 2 merged" /></a>
   <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3ACodeEditApp%2FCodeEdit&type=pullrequests"><img src="https://img.shields.io/badge/CodeEdit-2%20merged-58A6FF?style=for-the-badge&logo=swift&logoColor=white&labelColor=333333" alt="CodeEdit: 2 merged" /></a>
+  <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Agetsentry%2Fsentry-dart&type=pullrequests"><img src="https://img.shields.io/badge/Sentry%20Dart-1%20merged-58A6FF?style=for-the-badge&logo=sentry&logoColor=white&labelColor=333333" alt="Sentry Dart: 1 merged" /></a>
   <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Aiina%2Fiina&type=pullrequests"><img src="https://img.shields.io/badge/IINA-1%20merged-58A6FF?style=for-the-badge&logo=apple&logoColor=white&labelColor=333333" alt="IINA: 1 merged" /></a>
 </p>
 <!-- OSS-BADGES:END -->
@@ -43,20 +45,40 @@ Outside of work: I freelance, I'm a father (to one of each), and I paint/draw wh
 
 - **Model plugin:** send back empty signed thinking blocks ([#6838](https://github.com/genkit-ai/genkit/pull/6838), merged)
 - **OpenAI-compatible plugin:** keep assistant text alongside tool calls ([#6792](https://github.com/genkit-ai/genkit/pull/6792), merged)
-- In review: `deleteSession` for agents in [JS](https://github.com/genkit-ai/genkit/pull/6857) and [Go](https://github.com/genkit-ai/genkit/pull/6858), routing provider betas to the beta API ([#6800](https://github.com/genkit-ai/genkit/pull/6800)), and function tools for Antigravity ([#6802](https://github.com/genkit-ai/genkit/pull/6802))
+- **Go agents:** `Agent.DeleteSession` and the `SessionDeleter` store capability ([#6858](https://github.com/genkit-ai/genkit/pull/6858), merged)
+- **Python Anthropic plugin:** the signed-thinking-block fix ported to the Python SDK ([genkit-python#147](https://github.com/genkit-ai/genkit-python/pull/147), merged)
+- In review: `deleteSession` for JS agents ([#6857](https://github.com/genkit-ai/genkit/pull/6857)) and routing provider betas to the beta API ([#6800](https://github.com/genkit-ai/genkit/pull/6800))
 
-**Mobile: [Firefox iOS](https://github.com/mozilla-mobile/firefox-ios)** — crash fixes, Redux state architecture, and paying down technical debt in the tab and bookmarks layers:
+**Mobile: [Firefox iOS](https://github.com/mozilla-mobile/firefox-ios)** — crash fixes, the Swift 6 migration, Redux state architecture, and paying down technical debt in the tab and bookmarks layers:
 
 - **[Logins] Fix crash from concurrent `addLogin`/`updateLogin`/`verifyLogins` calls** ([#34973](https://github.com/mozilla-mobile/firefox-ios/pull/34973))
 - **[Redux] Adopt the `@Copyable` macro** across `TabTrayState`, `RemoteTabsPanelState`, and `TabPeekState` ([#34838](https://github.com/mozilla-mobile/firefox-ios/pull/34838), [#34762](https://github.com/mozilla-mobile/firefox-ios/pull/34762), [#34744](https://github.com/mozilla-mobile/firefox-ios/pull/34744))
+- **[Swift 6] Move `SQLiteQueue.getQueuedTabs` to Swift Concurrency and make `EditBookmarkViewModel` `@MainActor`** ([#36481](https://github.com/mozilla-mobile/firefox-ios/pull/36481), [#36520](https://github.com/mozilla-mobile/firefox-ios/pull/36520))
+- **[BVC] Fix a retain cycle from the navigation contextual hint** ([#36241](https://github.com/mozilla-mobile/firefox-ios/pull/36241))
 - **[Tab Tray] Explicitly unsubscribe from the Redux store on teardown** ([#35123](https://github.com/mozilla-mobile/firefox-ios/pull/35123))
 - **Reader mode navigation moved onto `NavigationBrowserAction`** ([#35319](https://github.com/mozilla-mobile/firefox-ios/pull/35319))
 
-**Dart & Flutter:** in [`dart-lang/tools`](https://github.com/dart-lang/tools) I've landed multiple superclass constraints and cascade helpers for `code_builder`, setext heading precedence and nested-list fixes in `markdown`, `strictProtocolChecks` for `json_rpc_2`, and `PathDependency` constraints in `pubspec_parse`. I also cut memory use when saving Performance data in [Flutter DevTools](https://github.com/flutter/devtools) ([#10034](https://github.com/flutter/devtools/pull/10034)), with more in review across the toolchain and the [Dart SDK](https://github.com/dart-lang/sdk) analysis server.
+**Dart & Flutter:** in [`dart-lang/tools`](https://github.com/dart-lang/tools) I've landed multiple superclass constraints and cascade helpers for `code_builder`, setext heading precedence and nested-list fixes in `markdown`, `strictProtocolChecks` for `json_rpc_2`, `PathDependency` constraints in `pubspec_parse`, and a guard against oversized log files in `unified_analytics`. I also cut memory use when saving Performance data in [Flutter DevTools](https://github.com/flutter/devtools) ([#10034](https://github.com/flutter/devtools/pull/10034)), fixed the discrete `Slider` picking the wrong tick near the track ends in [flutter/packages](https://github.com/flutter/packages/pull/12927), and routed replay network details through sentry-java's own hint in [`sentry-dart`](https://github.com/getsentry/sentry-dart/pull/3980). More is in review across [Flutter](https://github.com/flutter/flutter), [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) and the [Dart SDK](https://github.com/dart-lang/sdk) analysis server.
 
-I've also sent fixes to [Flutter](https://github.com/flutter/flutter) (widgets and tooling), [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy), and [`sentry-dart`](https://github.com/getsentry/sentry-dart), most still in review.
+**Local AI: [VoiceStudio](https://github.com/debpalash/VoiceStudio)** — fixes to the open-source voice cloning and dubbing studio: Arabic, Chinese and Kurdish dub targets, interrupted Android phone clones, and the Colab security-floor check.
 
 Earlier on Apple platforms: fixes in [**IINA**](https://github.com/iina/iina) (PiP sizing on full-screen transitions), [**CodeEdit**](https://github.com/CodeEditApp/CodeEdit), and Brave iOS.
+
+**Recently merged** (updated daily)
+
+<!-- RECENT-PRS:START -->
+<table>
+  <tr><th>Project</th><th>Pull request</th><th>Merged</th></tr>
+  <tr><td><a href="https://github.com/genkit-ai/genkit-python">genkit-ai/genkit-python</a></td><td><a href="https://github.com/genkit-ai/genkit-python/pull/147">fix(py/plugins/anthropic): send back empty signed thinking blocks</a></td><td>2026-11-30</td></tr>
+  <tr><td><a href="https://github.com/genkit-ai/genkit">genkit-ai/genkit</a></td><td><a href="https://github.com/genkit-ai/genkit/pull/6858">feat(go/ai/exp): add Agent.DeleteSession and the SessionDeleter store capability</a></td><td>2026-11-25</td></tr>
+  <tr><td><a href="https://github.com/mozilla-mobile/firefox-ios">mozilla-mobile/firefox-ios</a></td><td><a href="https://github.com/mozilla-mobile/firefox-ios/pull/35280">BugFix FXIOS-10152 [Toast] Fix clipboard toast not showing on foreground</a></td><td>2026-11-24</td></tr>
+  <tr><td><a href="https://github.com/getsentry/sentry-dart">getsentry/sentry-dart</a></td><td><a href="https://github.com/getsentry/sentry-dart/pull/3980">fix(replay): Route network detail through sentry-java's own hint</a></td><td>2026-11-19</td></tr>
+  <tr><td><a href="https://github.com/mozilla-mobile/firefox-ios">mozilla-mobile/firefox-ios</a></td><td><a href="https://github.com/mozilla-mobile/firefox-ios/pull/36520">Refactor FXIOS-14161 [Swift 6 Migration] Make EditBookmarkViewModel MainActor isolated</a></td><td>2026-11-18</td></tr>
+  <tr><td><a href="https://github.com/dart-lang/tools">dart-lang/tools</a></td><td><a href="https://github.com/dart-lang/tools/pull/2575">[unified_analytics] Guard logFileStats against oversized or corrupted log files</a></td><td>2026-11-16</td></tr>
+  <tr><td><a href="https://github.com/debpalash/VoiceStudio">debpalash/VoiceStudio</a></td><td><a href="https://github.com/debpalash/VoiceStudio/pull/4069">fix(colab): security-floor check with duplicate packages, UI through the new proxy</a></td><td>2026-11-13</td></tr>
+  <tr><td><a href="https://github.com/mozilla-mobile/firefox-ios">mozilla-mobile/firefox-ios</a></td><td><a href="https://github.com/mozilla-mobile/firefox-ios/pull/36482">Bugfix FXIOS-12016 [History] Remove all list rows for a URL deleted from search</a></td><td>2026-11-13</td></tr>
+</table>
+<!-- RECENT-PRS:END -->
 
 → &nbsp;Browse everything I've [**opened**](https://github.com/search?q=author%3Ahkarmoush+is%3Apr&type=pullrequests) or had [**merged**](https://github.com/search?q=author%3Ahkarmoush+is%3Apr+is%3Amerged&type=pullrequests) across public repos.
 
