@@ -1,30 +1,13 @@
 <div align="center">
   <a href="https://github.com/hkarmoush">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hasan+Armoush;Lead+Mobile+Engineer+%40+5Y+Technology;Flutter+%26+SwiftUI+Craftsman;Moving+toward+AI+%26+full-stack+engineering;Father.+Freelancer.+Artist." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hasan+Armoush;Lead+Mobile+Engineer+%40+5Y+Technology;Flutter+%26+SwiftUI+Craftsman;Moving+toward+AI+%26+full-stack+engineering;Father.+Artist." alt="Typing SVG" />
   </a>
 </div>
 
-## 👨🏻‍💻 &nbsp;About Me
-
-I care a lot about scale — not just of systems, but of teams. Helping people grow is honestly the part of the job I enjoy most.
-
-I studied Computer Engineering at three universities in three different countries, and dropped out of all three. Make of that what you will — I like to think the classroom was just never where I learned best.
-
-Most of my real education has come from building things and reading way too much about mobile architecture and UI/UX along the way. I'm deeply invested in the open-source community, regularly contributing to projects that shape the mobile and Dart ecosystem.
-
-Lately I've been steering toward **AI engineering**: I contribute to [Genkit](https://github.com/genkit-ai/genkit), Google's open-source framework for building agentic apps, and I want to spend more of my time building AI-powered products. I'm comfortable on the backend and web too, with **NestJS** and **Next.js**.
-
-Outside of work: I freelance, I'm a father (to one of each), and I paint/draw whenever I get the chance.
-
-## 🧠 &nbsp;What I Focus On
-- 🏗️ &nbsp; Designing mobile systems that hold up as teams and codebases grow — built for where the product is heading, not just where it is today.
-- 🎥 &nbsp; Years spent in Video on Demand, obsessing over the small details that make streaming actually feel smooth.
-- 🛠 &nbsp; Flutter and SwiftUI are my daily tools, whichever the project calls for.
-- ⚙️ &nbsp; A firm believer in SOLID principles — not as dogma, but because untangling bad architecture later is nobody's idea of fun.
-- 🤖 &nbsp; AI-powered products: model-provider plugins, tool calling, and agent/session plumbing in Genkit, and bringing that to mobile and web apps.
-- 🧩 &nbsp; Full-stack when the product needs it: NestJS APIs and Next.js front ends alongside the mobile apps.
-- 🧑‍🤝‍🧑 &nbsp; Leading mobile teams, mostly by trying to be the mentor I wish I'd had earlier on.
-- 🌐 &nbsp; Contributing to open-source ecosystems that I believe in — shipping fixes and features that benefit the community.
+<p align="center">
+  Lead mobile engineer (Flutter &amp; SwiftUI) at 5Y Technology, moving toward AI engineering.<br>
+  Merged work in <b>Firefox for iOS</b>, <b>Dart's tooling</b> and Google's <b>Genkit</b>.
+</p>
 
 ## 🌐 &nbsp;Open Source
 
@@ -80,7 +63,17 @@ Earlier on Apple platforms: fixes in [**IINA**](https://github.com/iina/iina) (P
 </table>
 <!-- RECENT-PRS:END -->
 
-→ &nbsp;Browse everything I've [**opened**](https://github.com/search?q=author%3Ahkarmoush+is%3Apr&type=pullrequests) or had [**merged**](https://github.com/search?q=author%3Ahkarmoush+is%3Apr+is%3Amerged&type=pullrequests) across public repos.
+→ &nbsp;Browse everything I've had [**merged**](https://github.com/search?q=author%3Ahkarmoush+is%3Apr+is%3Amerged&type=pullrequests) across public repos.
+
+## 👨🏻‍💻 &nbsp;About Me
+
+I care about scale — of systems and of teams. Helping people grow is the part of the job I enjoy most, and I lead mobile teams by trying to be the mentor I wish I'd had earlier on.
+
+I'm mostly self-taught: I studied Computer Engineering in three countries, but most of what I know came from building things and reading far too much about mobile architecture and UI/UX. Years in Video on Demand taught me to obsess over the small details that make streaming feel smooth.
+
+Lately I've been steering toward **AI engineering**: model-provider plugins, tool calling and agent/session plumbing in [Genkit](https://github.com/genkit-ai/genkit), and bringing that into mobile and web apps. I'm comfortable on the backend and web too, with **NestJS** and **Next.js**.
+
+Outside of work I freelance, I'm a father (to one of each), and I paint and draw whenever I get the chance.
 
 ## 🛠 &nbsp;Tech Stack
 
