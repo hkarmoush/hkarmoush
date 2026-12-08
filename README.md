@@ -13,7 +13,7 @@
 
 <!-- OSS-BADGES:START -->
 <p align="center">
-  <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Amozilla-mobile%2Ffirefox-ios&type=pullrequests"><img src="https://img.shields.io/badge/Firefox%20iOS-20%20merged-58A6FF?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=333333" alt="Firefox iOS: 20 merged" /></a>
+  <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Amozilla-mobile%2Ffirefox-ios&type=pullrequests"><img src="https://img.shields.io/badge/Firefox%20iOS-21%20merged-58A6FF?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=333333" alt="Firefox iOS: 21 merged" /></a>
   <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Adart-lang%2Ftools&type=pullrequests"><img src="https://img.shields.io/badge/dart--lang%2Ftools-8%20merged-58A6FF?style=for-the-badge&logo=dart&logoColor=white&labelColor=333333" alt="dart-lang/tools: 8 merged" /></a>
   <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Agenkit-ai%2Fgenkit%20repo%3Agenkit-ai%2Fgenkit-python&type=pullrequests"><img src="https://img.shields.io/badge/Genkit-4%20merged-58A6FF?style=for-the-badge&logo=firebase&logoColor=white&labelColor=333333" alt="Genkit: 4 merged" /></a>
   <a href="https://github.com/search?q=author%3Ahkarmoush%20is%3Apr%20is%3Amerged%20repo%3Aflutter%2Fflutter%20repo%3Aflutter%2Fpackages%20repo%3Aflutter%2Fdevtools&type=pullrequests"><img src="https://img.shields.io/badge/Flutter-2%20merged-58A6FF?style=for-the-badge&logo=flutter&logoColor=white&labelColor=333333" alt="Flutter: 2 merged" /></a>
@@ -51,6 +51,7 @@ Earlier on Apple platforms: fixes in [**IINA**](https://github.com/iina/iina) (P
 <!-- RECENT-PRS:START -->
 <table>
   <tr><th>Project</th><th>Pull request</th><th>Merged</th></tr>
+  <tr><td><a href="https://github.com/mozilla-mobile/firefox-ios">mozilla-mobile/firefox-ios</a></td><td><a href="https://github.com/mozilla-mobile/firefox-ios/pull/36828">BugFix FXIOS-14671 [Reader Mode] Fix legacy reader page stuck on "Loading content…"</a></td><td>2026-12-07</td></tr>
   <tr><td><a href="https://github.com/mozilla-mobile/firefox-ios">mozilla-mobile/firefox-ios</a></td><td><a href="https://github.com/mozilla-mobile/firefox-ios/pull/36981">Refactor FXIOS-14160 [Swift 6 Migration] Make EditFolderViewModel MainActor isolated</a></td><td>2026-12-07</td></tr>
   <tr><td><a href="https://github.com/genkit-ai/genkit-python">genkit-ai/genkit-python</a></td><td><a href="https://github.com/genkit-ai/genkit-python/pull/147">fix(py/plugins/anthropic): send back empty signed thinking blocks</a></td><td>2026-11-30</td></tr>
   <tr><td><a href="https://github.com/genkit-ai/genkit">genkit-ai/genkit</a></td><td><a href="https://github.com/genkit-ai/genkit/pull/6858">feat(go/ai/exp): add Agent.DeleteSession and the SessionDeleter store capability</a></td><td>2026-11-25</td></tr>
@@ -58,7 +59,6 @@ Earlier on Apple platforms: fixes in [**IINA**](https://github.com/iina/iina) (P
   <tr><td><a href="https://github.com/getsentry/sentry-dart">getsentry/sentry-dart</a></td><td><a href="https://github.com/getsentry/sentry-dart/pull/3980">fix(replay): Route network detail through sentry-java's own hint</a></td><td>2026-11-19</td></tr>
   <tr><td><a href="https://github.com/mozilla-mobile/firefox-ios">mozilla-mobile/firefox-ios</a></td><td><a href="https://github.com/mozilla-mobile/firefox-ios/pull/36520">Refactor FXIOS-14161 [Swift 6 Migration] Make EditBookmarkViewModel MainActor isolated</a></td><td>2026-11-18</td></tr>
   <tr><td><a href="https://github.com/dart-lang/tools">dart-lang/tools</a></td><td><a href="https://github.com/dart-lang/tools/pull/2575">[unified_analytics] Guard logFileStats against oversized or corrupted log files</a></td><td>2026-11-16</td></tr>
-  <tr><td><a href="https://github.com/mozilla-mobile/firefox-ios">mozilla-mobile/firefox-ios</a></td><td><a href="https://github.com/mozilla-mobile/firefox-ios/pull/36482">Bugfix FXIOS-12016 [History] Remove all list rows for a URL deleted from search</a></td><td>2026-11-13</td></tr>
 </table>
 <!-- RECENT-PRS:END -->
 
